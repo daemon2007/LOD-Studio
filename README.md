@@ -1,7 +1,7 @@
 # LOD Character Studio (`v0.3.2-beta`)
 
 > **Unofficial, noncommercial community character importer and animation editor** for *The Legend of Dragoon* HD remaster *(formerly HD Pose Studio)*.  
-> **Just want to play the HD game?** Download [**LOD HD Player (`v0.1.4-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.4-beta) instead.
+> **Just want to play the HD game?** Download [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) instead.
 
 Import custom rigged 3D **battle** models for **all nine playable characters** (Dart, Lavitz, Shana, Rose, Haschel, Albert, Meru, Kongol, and Miranda), refine poses and animations, inspect native PS1 actors, and test your changes in-game with the optional Companion runtime. Includes **Interactive Academy v26.1** built in.
 
@@ -46,7 +46,7 @@ Download from the **[Latest Release (`v0.3.2-beta`)](https://github.com/daemon20
 ### Path B: Test & Live-Preview Your Custom Characters In-Game (Optional)
 *Requires Windows x64 [Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html), official [Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0), and your NTSC-U game discs or `files` folder.*
 
-> **Note on Player versions for Companion HD mode:** Companion `v0.3.2-beta` was built and qualified with Player `v0.1.2-beta` and passed file/launch checks with [`v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta). It has **not** yet been tested with `Player v0.1.4-beta` (Studio `v0.3.3` will align with the latest Player). Without a Player configured, the Companion runs in Native mode.
+> **Note on Player versions for Companion HD mode:** Companion `v0.3.2-beta` was built and qualified with Player `v0.1.2-beta` and passed file/launch checks with [`v0.1.3-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.3-beta). It has **not** yet been tested with `Player v0.1.5-beta` (Studio `v0.3.3` will align with the latest Player). Without a Player configured, the Companion runs in Native mode.
 
 1. Extract `LOD-Character-Studio-v0.3.2-beta-companion-win64.zip` into its own folder and double-click **`Setup.cmd`**. It installs side by side into `%LOCALAPPDATA%\LOD HD Studio Companion 0.3.2` without modifying your Player.
 2. **Manage replacements:** Studio auto-detects a Companion installed in its default folder. Use **File → Character Replacements** to enable, disable, or restore built-in models anytime.
