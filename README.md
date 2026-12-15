@@ -19,19 +19,38 @@
 
 ---
 
-## 🎬 Watch LOD Studio + HD Play In Action
+## 📦 Start with two ZIPs
 
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
-    <img src="https://img.youtube.com/vi/Z8pGTjOpOmM/maxresdefault.jpg" alt="LOD Studio + HD Play (Beta)" width="80%" />
-  </a>
-  <br />
-  <strong><a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">▶ Watch LOD Studio + HD Play (Beta) on YouTube</a></strong>
-</div>
+**[1 · Studio app](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip)** (61.9 MiB) &nbsp; + &nbsp; **[2 · Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip)** (43.7 MiB)
+
+Have your extracted NTSC-U game `files` folder ready. Studio includes Java and the Interactive Academy. You can add the Companion later for in-game testing.
 
 ---
 
-## 📦 Which File Should I Download?
+## 🚀 Quick Start (3 Steps)
+
+### Path A: Studio Only (Import, Pose & Interactive Academy)
+*Java is bundled — no Player or separate Java installation is required.*
+
+1. **Unzip Studio** into a new, writable folder with a simple path (e.g., `C:\Tools\LOD-Character-Studio` — avoid `Program Files` or non-English characters).
+2. **Unzip Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) into the **same folder** containing `LOD Character Studio.exe`.
+3. **Double-click `Launch Studio.cmd`** and select your extracted NTSC-U game `files` folder (`SCUS_944.91`). Press **`F1`** anytime for the built-in Interactive Academy.
+
+> [!TIP]
+> **Quick check** — Open the folder containing `LOD Character Studio.exe`. You should see `library` beside it. If the sample rigs are missing, check whether you extracted Starter Assets one folder too deep.
+
+The beta is unsigned. [Checksums and release files](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta) are available for verification.
+
+### Path B: Test Your Custom Characters In-Game (Optional)
+*Requires Windows x64 [Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html), official [Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0), your NTSC-U game discs or `files` folder, and [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) for HD play.*
+
+1. Unzip `LOD-Character-Studio-v0.3.3-beta-companion-win64.zip` and double-click **`Setup.cmd`**. It auto-detects `%LOCALAPPDATA%\LOD HD Player\runtime` and installs side by side into `%LOCALAPPDATA%\LOD HD Studio Companion 0.3.3` (copying saves/packages from older Companions automatically).
+2. In Studio, use **File → Character Replacements** to enable, disable, or restore any character (battle or field).
+3. To preview live, start **`Live Game.cmd`**, open Studio's **Live Game** tab, and click **Connect**.
+
+---
+
+## 📦 All downloads
 
 Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)**:
 
@@ -54,24 +73,15 @@ Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon20
 
 ---
 
-## 🚀 Quick Start (3 Steps)
+## 🎬 Watch LOD Studio + HD Play In Action
 
-### Path A: Studio Only (Import, Pose & Interactive Academy)
-*Java is bundled — no Player or separate Java installation is required.*
-
-1. **Unzip Studio** into a new, writable folder with a simple path (e.g., `C:\Tools\LOD-Character-Studio` — avoid `Program Files` or non-English characters).
-2. **Unzip Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) into the **same folder** containing `LOD Character Studio.exe`.
-3. **Double-click `Launch Studio.cmd`** and select your extracted NTSC-U game `files` folder (`SCUS_944.91`). Press **`F1`** anytime for the built-in Interactive Academy.
-
-> [!TIP]
-> **Windows SmartScreen:** Beta binaries are unsigned — if Windows warns you, click **More info → Run anyway**.
-
-### Path B: Test Your Custom Characters In-Game (Optional)
-*Requires Windows x64 [Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html), official [Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0), your NTSC-U game discs or `files` folder, and [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) for HD play.*
-
-1. Unzip `LOD-Character-Studio-v0.3.3-beta-companion-win64.zip` and double-click **`Setup.cmd`**. It auto-detects `%LOCALAPPDATA%\LOD HD Player\runtime` and installs side by side into `%LOCALAPPDATA%\LOD HD Studio Companion 0.3.3` (copying saves/packages from older Companions automatically).
-2. In Studio, use **File → Character Replacements** to enable, disable, or restore any character (battle or field).
-3. To preview live, start **`Live Game.cmd`**, open Studio's **Live Game** tab, and click **Connect**.
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
+    <img src="https://img.youtube.com/vi/Z8pGTjOpOmM/maxresdefault.jpg" alt="LOD Studio + HD Play (Beta)" width="80%" />
+  </a>
+  <br />
+  <strong><a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">▶ Watch LOD Studio + HD Play (Beta) on YouTube</a></strong>
+</div>
 
 ---
 
