@@ -1,13 +1,37 @@
-# LOD Character Studio (`v0.3.3-beta`)
+<div align="center">
 
-> **Unofficial, noncommercial community character importer & animation editor** for *The Legend of Dragoon* HD remaster.  
+# 🎨 LOD Character Studio (`v0.3.3-beta`)
+
+**Import custom rigged 3D models for all 9 playable characters (battle & outside battle), edit animations, and preview live in-game.**
+
+[![Download Studio](https://img.shields.io/badge/Download-LOD%20Studio%20v0.3.3--beta-6d28d9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip)
+[![Watch Showcase](https://img.shields.io/badge/YouTube-LOD%20Studio%20%2B%20HD%20Play-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Z8pGTjOpOmM)
+[![Just Want to Play?](https://img.shields.io/badge/Just%20Play%20HD-LOD%20HD%20Player%20v0.1.5--beta-c81e1e?style=for-the-badge)](https://github.com/daemon2007/LOD-HD-Player/releases/latest)
+
+![Latest Release](https://img.shields.io/github/v/release/daemon2007/LOD-Studio?style=flat-square&color=6d28d9)
+![Java Bundled](https://img.shields.io/badge/Java-Bundled%20(No%20Install)-16a34a?style=flat-square)
+![All 9 Characters](https://img.shields.io/badge/Import-All%209%20Battle%20%2B%20Field-2563eb?style=flat-square)
+
+</div>
+
+> [!NOTE]
 > **Just want to play the HD game?** Download [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) instead.
-
-Import your own rigged 3D models for **all 9 playable characters** — in **battle AND outside battle (field)** — polish poses and animations, inspect native PS1 actors, and test everything in-game with the optional Companion runtime. Includes **Interactive Academy v26.1** built in.
 
 ---
 
-## Which File Should I Download?
+## 🎬 Watch LOD Studio + HD Play In Action
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
+    <img src="https://img.youtube.com/vi/Z8pGTjOpOmM/maxresdefault.jpg" alt="LOD Studio + HD Play (Beta)" width="80%" />
+  </a>
+  <br />
+  <strong><a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">▶ Watch LOD Studio + HD Play (Beta) on YouTube</a></strong>
+</div>
+
+---
+
+## 📦 Which File Should I Download?
 
 Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)**:
 
@@ -30,7 +54,7 @@ Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon20
 
 ---
 
-## Quick Start (3 Steps)
+## 🚀 Quick Start (3 Steps)
 
 ### Path A: Studio Only (Import, Pose & Interactive Academy)
 *Java is bundled — no Player or separate Java installation is required.*
@@ -38,7 +62,9 @@ Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon20
 1. **Unzip Studio** into a new, writable folder with a simple path (e.g., `C:\Tools\LOD-Character-Studio` — avoid `Program Files` or non-English characters).
 2. **Unzip Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) into the **same folder** containing `LOD Character Studio.exe`.
 3. **Double-click `Launch Studio.cmd`** and select your extracted NTSC-U game `files` folder (`SCUS_944.91`). Press **`F1`** anytime for the built-in Interactive Academy.
-   - *Windows SmartScreen:* Beta binaries are unsigned — click **More info → Run anyway**.
+
+> [!TIP]
+> **Windows SmartScreen:** Beta binaries are unsigned — if Windows warns you, click **More info → Run anyway**.
 
 ### Path B: Test Your Custom Characters In-Game (Optional)
 *Requires Windows x64 [Java 25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html), official [Severed Chains 3.0.0 (Windows x64)](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains/releases/tag/release-3.0.0), your NTSC-U game discs or `files` folder, and [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) for HD play.*
@@ -49,7 +75,7 @@ Download from the **[Latest Release (`v0.3.3-beta`)](https://github.com/daemon20
 
 ---
 
-## Guides, Source & Legal Notice
+## 📖 Guides, Source & Legal Notice
 
 - **Guides:** [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) · [Known Limitations](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/KNOWN_LIMITATIONS.md) · [Full `v0.3.3-beta` Release Notes](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)
 - **Developers:** [Build from Source](BUILD.md) · [License](LICENSE) · [Credits](CREDITS) · [Third-Party Notices](THIRD_PARTY.md)
