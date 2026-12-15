@@ -11,7 +11,7 @@ Compatibility fix for v0.3-beta, with Interactive Academy v26.1 and a companion 
 
 ## Before you download
 
-- **HD in the game needs LOD HD Player [v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta).** Studio itself does not need a Player.
+- **HD in the game needs LOD HD Player [v0.1.2-beta](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.2-beta).** Studio itself does not need a Player.
 - **New character import is for Dart only** (battle normal form, or standing field form), and the game activates only Dart packages. v0.2-beta offered other characters for Studio-side calibration; v0.3 does not.
 - **Studio does not find a running game by itself.** Connect it by hand, as described below.
 
@@ -38,7 +38,7 @@ Compatibility fix for v0.3-beta, with Interactive Academy v26.1 and a companion 
 ## Install Studio
 
 1. Unzip into a new, writable folder with a plain (ASCII) path. Do not unzip over an older Studio, into Program Files, or into a game folder.
-2. Download the Studio Starter Assets (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) from [LOD-HD-Assets v0.1.0-beta](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/tag/v0.1.0-beta) and extract them into the folder that contains `HD Pose Studio.exe`.
+2. Download the Studio Starter Assets (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) from [LOD-HD-Assets v0.1.0-beta](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta) and extract them into the folder that contains `HD Pose Studio.exe`.
 3. Run **Launch Studio.cmd** and enter your extracted game files folder (the one that contains `SCUS_944.91`). Importing, original animations and packaging need it.
 
 ## Install the companion (to play your changes)

@@ -25,7 +25,7 @@ PLAYING YOUR CHANGES
 HD USES THE CURRENT PLAYER, v0.1.2-beta
   HD characters in the companion come from an installed LOD HD Player
   v0.1.2-beta:
-    https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta
+    https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.2-beta
   By default it installs to %LOCALAPPDATA%\LOD HD Player Beta, and the
   companion's Setup offers it. You do not need an older Player.
 
