@@ -18,7 +18,7 @@
 
 <br /><br />
 
-<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Portable Java 25 Bundled &nbsp;·&nbsp; <b>v0.4.0-beta</b> &nbsp;·&nbsp; Paired with Player <b>v0.1.6-beta to v0.1.8-beta</b></sub><br />
+<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Portable Java 25 Bundled &nbsp;·&nbsp; <b>v0.4.0-beta</b> &nbsp;·&nbsp; Paired with Player <b>v0.1.6-beta to v0.1.9-beta</b></sub><br />
 <sub><b>LOD Character Studio</b> (formerly HD Pose Studio) — unofficial, noncommercial character import, weapon &amp; animation suite for <i>The Legend of Dragoon HD Remaster</i>.</sub>
 
 </div>
@@ -59,7 +59,7 @@
 1. **Download Studio:** Get [`LOD-Character-Studio-v0.4.0-beta-win64.zip`](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-win64.zip) (63.4 MiB) from [Releases](https://github.com/daemon2007/LOD-Studio/releases/latest) and extract into a new, writable ASCII folder. *(Studio does not have an `Update.cmd`; download new releases here.)*
 2. **Add Starter Assets:** Download **Kongol Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) from [LOD-HD-Assets Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) and extract into the same folder as `LOD Character Studio.exe`.
 3. **Launch &amp; Learn:** Double-click **`Launch Studio.cmd`** and press **F1** (or **Help → Open the full user manual**) to start **Interactive Academy v27**.
-4. **Live Preview (Optional):** Download [`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB) and run `Setup.cmd`. For HD mode, point it to your installed Player `v0.1.6-beta`, `v0.1.7-beta` or [`v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta) runtime folder *(Setup's prompt still says `v0.1.6-beta` but accepts versions up to `v0.1.8-beta`; `v0.1.5-beta` and earlier are refused. If the Companion's Setup stops with `Canonical Ogg digest mismatch`, that is its older audio check, not your Player version; it needs a Studio update)*.
+4. **Live Preview (Optional):** Download [`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB) and run `Setup.cmd`. For HD mode, point it to your installed Player `v0.1.6-beta`, `v0.1.7-beta`, `v0.1.8-beta` or [`v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta) runtime folder *(Setup's prompt still says `v0.1.6-beta` but accepts versions up to `v0.1.9-beta`; `v0.1.5-beta` and earlier are refused. If the Companion's Setup stops with `Canonical Ogg digest mismatch`, that is its older audio check, not your Player version; it needs a Studio update)*.
 
 <details>
 <summary><b>Upgrading, Authoring Packs &amp; Known Beta Limits (v0.4.0-beta)</b></summary>
@@ -94,7 +94,7 @@
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta) |
 | **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Academy onboarding, known limitations &amp; contributing | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
